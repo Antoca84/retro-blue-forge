@@ -11,9 +11,7 @@
         id: 'smart-desk',
         name: 'Smart Desk',
         description: 'Mezza scrivania dedicata in un ambiente condiviso e tranquillo.',
-        originalPrice: '€187,50',
-        price: '€150',
-        discountLabel: '-20%',
+        price: '€190',
         availability: 4,
         features: [
           'Mezza scrivania dedicata',
@@ -26,9 +24,7 @@
         id: 'full-desk',
         name: 'Full Desk',
         description: 'Una scrivania intera dedicata, con spazio per lavorare ogni giorno.',
-        originalPrice: '€300',
-        price: '€240',
-        discountLabel: '-20%',
+        price: '€300',
         availability: 2,
         featured: true,
         features: [

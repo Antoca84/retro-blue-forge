@@ -33,13 +33,11 @@
     grid.innerHTML = config.plans.map((plan) => `
       <article class="pricing-card${plan.featured ? ' featured' : ''}" aria-labelledby="${escapeHtml(plan.id)}-title">
         <div class="pricing-header">
-          <span class="discount-badge">${escapeHtml(plan.discountLabel)}</span>
           <h3 id="${escapeHtml(plan.id)}-title" class="pricing-name">${escapeHtml(plan.name)}</h3>
           <p class="pricing-desc">${escapeHtml(plan.description)}</p>
-          <div class="pricing-price" aria-label="Prezzo ${escapeHtml(plan.price)} al mese, da ${escapeHtml(plan.originalPrice)}">
-            <span class="price-original" aria-hidden="true">${escapeHtml(plan.originalPrice)}</span>
+          <div class="pricing-price" aria-label="Prezzo ${escapeHtml(plan.price)} più IVA al mese">
             <span class="price-amount">${escapeHtml(plan.price)}</span>
-            <span class="price-period">/mese</span>
+            <span class="price-period">+ IVA /mese</span>
           </div>
         </div>
         <p class="availability"><strong>${escapeHtml(plan.availability)} disponibili</strong></p>
